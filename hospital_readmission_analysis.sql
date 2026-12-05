@@ -176,7 +176,7 @@ SELECT
 	encounter_id,
     number_inpatient,
     NTILE(4) OVER (ORDER BY number_inpatient DESC) AS risk_quartile
-FROM diabetic_data_dedup;
+FROM patient_risk_base;
  
  
  ##risk tiers categorization 
